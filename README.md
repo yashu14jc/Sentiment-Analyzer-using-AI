@@ -1,4 +1,5 @@
 📌 Overview
+
 This project is a Sentiment Analysis System built using Python and Machine Learning techniques. It classifies text data (such as product reviews or social media posts) into Positive, Negative, or Neutral sentiments. The project utilizes TF-IDF for text vectorization and LinearSVC for classification, with additional preprocessing and class balancing techniques.
 
 🚀 Features
